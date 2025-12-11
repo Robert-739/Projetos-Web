@@ -1,0 +1,48 @@
+/*Robert William Leal Pereira 0062/25-1
+  Rivaldo Ap. Araujo Jr       0103/25-1*/
+
+@import url('https://fonts.googleapis.com/css2?family=Nosifer&display=swap');
+
+body{
+    font-family: Georgia,  serif;
+    background-color: black;
+    color: antiquewhite;
+    margin:0 15px;
+    padding: auto;
+    text-align: center;
+    line-height: 1.5;
+}
+h1{
+    color: #CC0000;
+    font-family: 'Nosifer', cursive;
+    text-transform: uppercase;
+    text-shadow: 0 0 10px rgba(204, 0, 0, 0.9); 
+}
+form{
+    background-color: #111111;
+    border:10px solid #330000;
+    box-shadow: 0 0 20px rgba(100, 0, 0, 0.7); 
+    max-width: 500px;
+    margin: auto;
+}
+input[type="text"],
+input[type="tel"],
+input[type="email"],
+input[type="number"],
+textarea {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin-bottom: 15px;
+    background-color: #0A0A0A; 
+    color: #FFFFFF; 
+    border: 2px solid #440000; 
+    box-shadow: inset 0 0 5px rgba(204, 0, 0, 0.3);
+    resize: none; 
+}
+input[type="submit"],
+input[type="reset"]{
+    background-color: #CC0000; 
+    color: #FFFFFF;
+    font-weight: 200;
+}
+

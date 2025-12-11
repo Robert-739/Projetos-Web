@@ -1,0 +1,74 @@
+/*Robert William Leal Pereira 0062/25-1
+  Rivaldo Ap. Araujo Jr       0103/25-1*/
+
+@import url('https://fonts.googleapis.com/css2?family=Nosifer&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap');
+
+body{
+    font-family: Cochin, Georgia, serif;
+    background-color: black;
+    color: antiquewhite;
+    margin:0 15px;
+    padding: auto;
+    text-align: center;
+    line-height: 1.5;
+}
+h1{
+    font-family: 'Nosifer', sans-serif;
+    color:#CC0000;
+    text-transform: uppercase;
+    text-shadow: 0 0 30px #CC0000, 0 0 30px rgba(255, 68, 68, 0.4);
+    border-bottom: 2px #CC0000;
+    padding-bottom: 15px;
+    margin-top: 40px;
+}
+h2,h3{
+    font-family: 'Nosifer', sans-serif;
+    color:#CC0000;
+    text-transform: uppercase;
+    text-shadow: 0 0 30px #CC0000, 0 0 30px rgba(255, 68, 68, 0.4);
+    border-bottom: 2px #CC0000;
+    padding-bottom: 15px;
+    margin-top: 40px;
+}
+ul{
+    max-width: 780px;
+    margin: 25px auto;
+    padding: 10px;
+    border: 1px #CC0000;
+    list-style-type: none;
+}
+img{
+    box-shadow:0 0 50px #CC0000;
+    transition: 0.5s;
+    
+}
+img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 30px #CC0000;
+}
+figcaption {
+    text-align: center;
+    color: gray; 
+    font-style: italic;
+    margin-bottom: 40px;
+    font-size: 1.3em;
+    text-transform: capitalize;
+}
+a{
+    color: #CC0000;
+    text-decoration: solid;
+}
+a:hover{
+    color: whitesmoke;
+    text-shadow: 0 0 15px whitesmoke;
+    transition: 0.6s;
+}
+p{
+    padding-bottom: 10px;
+}
+img{
+    border-radius: 20px;
+}
+
+

@@ -1,0 +1,73 @@
+<!--Robert William Leal Pereira 0062/25-1
+  Rivaldo Ap. Araujo Jr       0103/25-1-->
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="Regras Formulário.css">
+    <style type="text/css">
+    label{
+        display: inline-block;
+        width: 80;
+        text-align: left;
+        line-height: 2;
+    }
+    </style>
+</head>
+<body>
+    <h1>Formulário</h1>
+<div>
+    <form action="#" method="post">
+    <label for="nome">Nome</label>
+    <input type="text" name="nome" id="nome"><br>
+
+    <label for="celular">Celular</label>
+    <input type="tel" name="celular" id="celular" 
+    placeholder="19-99999 9999">
+    <br>
+
+    <label for="email">E-mail</label>
+    <input type="email" name="email" id="email"><br>
+
+    <label for="idade">Idade</label>
+    <input type="number" name="idade" id="idade" min="18" max="110" step="1"><br>
+
+    <label for="assistiu">Já assistiu algum Hellraiser?</label>
+    <input type="radio" name="assistiu" value="sim">Sim
+    <input type="radio" name="assistiu" value="não">Não<br>
+
+    <label for="qual">Se sim, qual?</label><br>
+    <input type="checkbox" name="qual" value="1">Hellraiser: Renascido do Inferno<br>
+    <input type="checkbox" name="qual" value="2">Hellraiser II: Renascido das Trevas<br>
+    <input type="checkbox" name="qual" value="3">Hellraiser III: Inferno na Terra<br>
+    <input type="checkbox" name="qual" value="4">Hellraiser IV: Herança Maldita<br>
+    <input type="checkbox" name="qual" value="5">Hellraiser: Inferno<br>
+    <input type="checkbox" name="qual" value="6">Hellraiser: Caçador do Inferno<br>
+    <input type="checkbox" name="qual" value="7">Hellraiser 7: O Retorno dos Mortos<br>
+    <input type="checkbox" name="qual" value="8">Hellraiser 8: O Mundo do Inferno<br>
+    <input type="checkbox" name="qual" value="9">Hellraiser: Revelações<br>
+    <input type="checkbox" name="qual" value="10">Hellraiser: Julgamento<br>
+    <input type="checkbox" name="qual" value="11">Hellraiser (2022)<br>
+
+    <label for="aprovação">Qual o nivel de aprovação para você?</label><br>
+    <input type="range" name="aprovação" id="aprovação" min="1" max="10" step="1"
+    oninput="valor_aprovação.value=aprovação.value">
+    <output name="valor_aprovação" id="valor_aprovação">5</output><br>
+
+    <label for="mensagem">Oque achou do filme?</label><br>
+    <textarea style="resize: none;" name="mensagem" id="mensagem" rows="5" cols="30"></textarea><br>
+
+    <input type="submit" value="Enviar">
+    <input type="reset" value="Apagar"><br>
+
+    <label for="arquivo">Enviar arquivo</label><br>
+    <input type="file" name="arquivo" id="arquivo">
+
+    </form>
+
+</div> 
+</body>
+</html>

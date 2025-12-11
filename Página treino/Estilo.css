@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@700&display=swap');
+
+body {
+    background-color: #0d0d0d;
+    background-image: linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    background-size: 20px 20px;
+    
+    color: #e8e8e8;
+    font-family: 'Roboto Mono', monospace; 
+    line-height: 1.7;
+    margin: 0;
+    padding: 30px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+body > * {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+h1 {
+    color: #ff3333; 
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 2.8em;
+    padding-bottom: 15px;
+    margin-bottom: 40px;
+    
+    border-bottom: 4px solid #cc0000;
+    box-shadow: 0 5px 10px rgba(204, 0, 0, 0.3);
+    
+    letter-spacing: 4px;
+}
+
+h3 {
+    color: #cccccc;
+    text-transform: uppercase;
+    font-size: 1.5em;
+    margin-top: 40px;
+    
+    border-left: 8px solid #333333;
+    padding-left: 15px;
+    background-color: rgba(20, 20, 20, 0.5); 
+    padding: 10px 15px;
+}
+
+p {
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    background: linear-gradient(90deg, #1f1f1f 0%, #292929 100%);
+    margin: 8px 0;
+    padding: 12px 15px;
+    border-left: 5px solid #ff3333; 
+    transition: background 0.3s, transform 0.3s;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+li:hover {
+    background: linear-gradient(90deg, #252525 0%, #353535 100%);
+    transform: translateX(5px);
+    border-left-color: #ff6666;
+}
+
+strong {
+    color: #ffffff; 
+    font-weight: 700;
+}
+
+figure {
+    margin: 30px 0;
+    text-align: center;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border: 5px solid #333333;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.7), 0 0 10px rgba(255, 51, 51, 0.3);
+    display: block; 
+    margin-left: 31%;
+    
+}
+
+figcaption {
+    color: #999999;
+    font-style: italic;
+    margin-top: 10px;
+    font-size: 0.9em;
+}
+
+
+a {
+    color: #ff3333;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #ffffff;
+}
